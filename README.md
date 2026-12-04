@@ -1,5 +1,11 @@
 # websync-validators
 
+> **Moved.** This package is now developed in [idrisiRehan/websync-plugins](https://github.com/idrisiRehan/websync-plugins/tree/main/packages/validators),
+> with WebSync's other open-source packages. Version 1.1.0 and later are released from there
+> (it adds GTIN/EAN/UPC barcode and ISBN checks). This repository is kept for history and no
+> longer receives changes.
+
+
 Offline validators for business and bank identifiers, with check-digit maths for each country's rules:
 
 - **EU, UK and Northern Ireland VAT numbers**: all 27 EU member states, GB and XI
